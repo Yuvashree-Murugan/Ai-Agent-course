@@ -1,0 +1,497 @@
+Book Name: Verity
+Author: Colleen Hoover
+Genre: Psychological Thriller
+Published Year: 2018
+
+This is a Psychological Thriller book written by Colleen Hoover.
+It was published in 2018.
+
+---
+
+Book Name: A Thousand Splendid Suns
+Author: Khaled Hosseini
+Genre: Historical Fiction
+Published Year: 2007
+
+This is a Historical Fiction book written by Khaled Hosseini.
+It was published in 2007.
+
+---
+
+Book Name: The Kite Runner
+Author: Khaled Hosseini
+Genre: Historical Fiction
+Published Year: 2003
+
+This is a Historical Fiction book written by Khaled Hosseini.
+It was published in 2003.
+
+---
+
+Book Name: Unbroken
+Author: Laura Hillenbrand
+Genre: Biography / Historical Nonfiction
+Published Year: 2010
+
+This is a Biography / Historical Nonfiction book written by Laura Hillenbrand.
+It was published in 2010.
+
+---
+
+Book Name: Redeeming Love
+Author: Francine Rivers
+Genre: Christian Historical Romance
+Published Year: 1991
+
+This is a Christian Historical Romance book written by Francine Rivers.
+It was published in 1991.
+
+---
+
+Book Name: And the Mountains Echoed
+Author: Khaled Hosseini
+Genre: Literary Fiction
+Published Year: 2013
+
+This is a Literary Fiction book written by Khaled Hosseini.
+It was published in 2013.
+
+---
+
+Book Name: It Ends with Us
+Author: Colleen Hoover
+Genre: Contemporary Romance
+Published Year: 2016
+
+This is a Contemporary Romance book written by Colleen Hoover.
+It was published in 2016.
+
+---
+
+Book Name: Ugly Love
+Author: Colleen Hoover
+Genre: Contemporary Romance
+Published Year: 2014
+
+This is a Contemporary Romance book written by Colleen Hoover.
+It was published in 2014.
+
+---
+
+Book Name: The Hunger Games
+Author: Suzanne Collins
+Genre: Dystopian Young Adult
+Published Year: 2008
+
+This is a Dystopian Young Adult book written by Suzanne Collins.
+It was published in 2008.
+
+---
+
+Book Name: Pride and Prejudice
+Author: Jane Austen
+Genre: Classic Romance
+Published Year: 1813
+
+This is a Classic Romance book written by Jane Austen.
+It was published in 1813.
+
+---
+
+Book Name: To Kill a Mockingbird
+Author: Harper Lee
+Genre: Classic Fiction
+Published Year: 1960
+
+This is a Classic Fiction book written by Harper Lee.
+It was published in 1960.
+
+---
+
+Book Name: 1984
+Author: George Orwell
+Genre: Dystopian Fiction
+Published Year: 1949
+
+This is a Dystopian Fiction book written by George Orwell.
+It was published in 1949.
+
+---
+
+Book Name: The Great Gatsby
+Author: F. Scott Fitzgerald
+Genre: Classic Fiction
+Published Year: 1925
+
+This is a Classic Fiction book written by F. Scott Fitzgerald.
+It was published in 1925.
+
+---
+
+Book Name: The Alchemist
+Author: Paulo Coelho
+Genre: Philosophical Fiction
+Published Year: 1988
+
+This is a Philosophical Fiction book written by Paulo Coelho.
+It was published in 1988.
+
+---
+
+Book Name: Harry Potter and the Philosopher's Stone
+Author: J.K. Rowling
+Genre: Fantasy
+Published Year: 1997
+
+This is a Fantasy book written by J.K. Rowling.
+It was published in 1997.
+
+---
+
+Book Name: The Hobbit
+Author: J.R.R. Tolkien
+Genre: Fantasy
+Published Year: 1937
+
+This is a Fantasy book written by J.R.R. Tolkien.
+It was published in 1937.
+
+---
+
+Book Name: Dune
+Author: Frank Herbert
+Genre: Science Fiction
+Published Year: 1965
+
+This is a Science Fiction book written by Frank Herbert.
+It was published in 1965.
+
+---
+
+Book Name: The Girl on the Train
+Author: Paula Hawkins
+Genre: Psychological Thriller
+Published Year: 2015
+
+This is a Psychological Thriller book written by Paula Hawkins.
+It was published in 2015.
+
+---
+
+Book Name: Gone Girl
+Author: Gillian Flynn
+Genre: Psychological Thriller
+Published Year: 2012
+
+This is a Psychological Thriller book written by Gillian Flynn.
+It was published in 2012.
+
+---
+
+Book Name: The Girl with the Dragon Tattoo
+Author: Stieg Larsson
+Genre: Crime Thriller
+Published Year: 2005
+
+This is a Crime Thriller book written by Stieg Larsson.
+It was published in 2005.
+
+---
+
+Book Name: The Silent Patient
+Author: Alex Michaelides
+Genre: Psychological Thriller
+Published Year: 2019
+
+This is a Psychological Thriller book written by Alex Michaelides.
+It was published in 2019.
+
+---
+
+Book Name: The Da Vinci Code
+Author: Dan Brown
+Genre: Mystery Thriller
+Published Year: 2003
+
+This is a Mystery Thriller book written by Dan Brown.
+It was published in 2003.
+
+---
+
+Book Name: Atomic Habits
+Author: James Clear
+Genre: Self-Help
+Published Year: 2018
+
+This is a Self-Help book written by James Clear.
+It was published in 2018.
+
+---
+
+Book Name: Sapiens
+Author: Yuval Noah Harari
+Genre: History / Nonfiction
+Published Year: 2011
+
+This is a History / Nonfiction book written by Yuval Noah Harari.
+It was published in 2011.
+
+---
+
+Book Name: Educated
+Author: Tara Westover
+Genre: Memoir
+Published Year: 2018
+
+This is a Memoir book written by Tara Westover.
+It was published in 2018.
+
+---
+
+Book Name: Becoming
+Author: Michelle Obama
+Genre: Memoir
+Published Year: 2018
+
+This is a Memoir book written by Michelle Obama.
+It was published in 2018.
+
+---
+
+Book Name: The Diary of a Young Girl
+Author: Anne Frank
+Genre: Memoir / Historical Nonfiction
+Published Year: 1947
+
+This is a Memoir / Historical Nonfiction book written by Anne Frank.
+It was published in 1947.
+
+---
+
+Book Name: Man's Search for Meaning
+Author: Viktor E. Frankl
+Genre: Psychology / Memoir
+Published Year: 1946
+
+This is a Psychology / Memoir book written by Viktor E. Frankl.
+It was published in 1946.
+
+---
+
+Book Name: The Book Thief
+Author: Markus Zusak
+Genre: Historical Fiction
+Published Year: 2005
+
+This is a Historical Fiction book written by Markus Zusak.
+It was published in 2005.
+
+---
+
+Book Name: Life of Pi
+Author: Yann Martel
+Genre: Adventure Fiction
+Published Year: 2001
+
+This is a Adventure Fiction book written by Yann Martel.
+It was published in 2001.
+
+---
+
+Book Name: The Fault in Our Stars
+Author: John Green
+Genre: Young Adult Romance
+Published Year: 2012
+
+This is a Young Adult Romance book written by John Green.
+It was published in 2012.
+
+---
+
+Book Name: Me Before You
+Author: Jojo Moyes
+Genre: Contemporary Romance
+Published Year: 2012
+
+This is a Contemporary Romance book written by Jojo Moyes.
+It was published in 2012.
+
+---
+
+Book Name: The Notebook
+Author: Nicholas Sparks
+Genre: Romance
+Published Year: 1996
+
+This is a Romance book written by Nicholas Sparks.
+It was published in 1996.
+
+---
+
+Book Name: Outlander
+Author: Diana Gabaldon
+Genre: Historical Fantasy Romance
+Published Year: 1991
+
+This is a Historical Fantasy Romance book written by Diana Gabaldon.
+It was published in 1991.
+
+---
+
+Book Name: The Handmaid's Tale
+Author: Margaret Atwood
+Genre: Dystopian Fiction
+Published Year: 1985
+
+This is a Dystopian Fiction book written by Margaret Atwood.
+It was published in 1985.
+
+---
+
+Book Name: Where the Crawdads Sing
+Author: Delia Owens
+Genre: Mystery / Coming-of-Age
+Published Year: 2018
+
+This is a Mystery / Coming-of-Age book written by Delia Owens.
+It was published in 2018.
+
+---
+
+Book Name: The Midnight Library
+Author: Matt Haig
+Genre: Fantasy / Contemporary Fiction
+Published Year: 2020
+
+This is a Fantasy / Contemporary Fiction book written by Matt Haig.
+It was published in 2020.
+
+---
+
+Book Name: Project Hail Mary
+Author: Andy Weir
+Genre: Science Fiction
+Published Year: 2021
+
+This is a Science Fiction book written by Andy Weir.
+It was published in 2021.
+
+---
+
+Book Name: The Martian
+Author: Andy Weir
+Genre: Science Fiction
+Published Year: 2011
+
+This is a Science Fiction book written by Andy Weir.
+It was published in 2011.
+
+---
+
+Book Name: Ender's Game
+Author: Orson Scott Card
+Genre: Science Fiction
+Published Year: 1985
+
+This is a Science Fiction book written by Orson Scott Card.
+It was published in 1985.
+
+---
+
+Book Name: The Name of the Wind
+Author: Patrick Rothfuss
+Genre: Epic Fantasy
+Published Year: 2007
+
+This is a Epic Fantasy book written by Patrick Rothfuss.
+It was published in 2007.
+
+---
+
+Book Name: A Game of Thrones
+Author: George R.R. Martin
+Genre: Epic Fantasy
+Published Year: 1996
+
+This is a Epic Fantasy book written by George R.R. Martin.
+It was published in 1996.
+
+---
+
+Book Name: Rich Dad Poor Dad
+Author: Robert T. Kiyosaki
+Genre: Personal Finance
+Published Year: 1997
+
+This is a Personal Finance book written by Robert T. Kiyosaki.
+It was published in 1997.
+
+---
+
+Book Name: Think and Grow Rich
+Author: Napoleon Hill
+Genre: Self-Help
+Published Year: 1937
+
+This is a Self-Help book written by Napoleon Hill.
+It was published in 1937.
+
+---
+
+Book Name: The 7 Habits of Highly Effective People
+Author: Stephen R. Covey
+Genre: Self-Help
+Published Year: 1989
+
+This is a Self-Help book written by Stephen R. Covey.
+It was published in 1989.
+
+---
+
+Book Name: Shantaram
+Author: Gregory David Roberts
+Genre: Adventure / Autobiographical Fiction
+Published Year: 2003
+
+This is a Adventure / Autobiographical Fiction book written by Gregory David Roberts.
+It was published in 2003.
+
+---
+
+Book Name: The God of Small Things
+Author: Arundhati Roy
+Genre: Literary Fiction
+Published Year: 1997
+
+This is a Literary Fiction book written by Arundhati Roy.
+It was published in 1997.
+
+---
+
+Book Name: The White Tiger
+Author: Aravind Adiga
+Genre: Literary Fiction
+Published Year: 2008
+
+This is a Literary Fiction book written by Aravind Adiga.
+It was published in 2008.
+
+---
+
+Book Name: Midnight's Children
+Author: Salman Rushdie
+Genre: Magical Realism
+Published Year: 1981
+
+This is a Magical Realism book written by Salman Rushdie.
+It was published in 1981.
+
+---
+
+Book Name: Wings of Fire
+Author: A.P.J. Abdul Kalam
+Genre: Autobiography
+Published Year: 1999
+
+This is a Autobiography book written by A.P.J. Abdul Kalam.
+It was published in 1999.

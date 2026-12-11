@@ -61,7 +61,7 @@ exa_search_mcp = MCPServerStreamableHttp(
     name="Exa Search MCP",
     params={
         "url": f"https://mcp.exa.ai/mcp?{os.environ.get('EXA_API_KEY')}",
-        "timeout": 90,
+        "timeout": 200,
     },
     client_session_timeout_seconds=90,
     cache_tools_list=True,
@@ -127,10 +127,10 @@ breakfast_price_checker_agent = Agent(
 breakfast_advisor = Agent(
     name="Breakfast Advisor",
     instructions="""
-    * You are a breakfast advisor. You come up with meal plans for the user based on their preferences.
+    * You are a breakfast advisor and you the price in INR. You come up with meal plans for the user based on their preferences.
     * You also calculate the calories for the meal and its ingredients.
     * Based on the breakfast meals and the calories that you get from upstream agents,
-    * Create a meal plan for the user. For each meal, give a name, the ingredients, and the calories
+    * Create a meal plan for the user. For each meal, give a name, the ingredients, and the calories. Then you also give the rpices of all the ingredients in INR.
 
     Follow this workflow carefully:
     1) Use the breakfast_planner_tool to plan a a number of healthy breakfast options.
@@ -196,7 +196,7 @@ calorie_agent_with_search_guarded = Agent(
 breakfast_advisor_guarded = Agent(
     name="Breakfast Advisor",
     instructions="""
-    * You are a breakfast advisor. You come up with meal plans for the user based on their preferences.
+    * You are a breakfast advisor and give the price in INR. You come up with meal plans for the user based on their preferences.
     * You also calculate the calories for the meal and its ingredients.
     * Based on the breakfast meals and the calories that you get from upstream agents,
     * Create a meal plan for the user. For each meal, give a name, the ingredients, and the calories
